@@ -29,7 +29,7 @@ CSS3 (Animations, Keyframes)
 
 Clone this repository
 
-git clone https://github.com/your-username/animationRotation.git
+git clone https://github.com/apekshavishwasrao2112/animationRotation.git
 
 
 Open task.html in your browser.
